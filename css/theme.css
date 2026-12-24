@@ -1,0 +1,31 @@
+:root {
+  --color-bg-top: #f8f8ff;
+  --color-bg-bottom: #b0e2ff;
+  --color-text: #ffffff;
+  --bg-fade-start: 70%;
+  --viewer-height: 65vh;
+  --viewer-shadow: rgba(0, 0, 0, 0.45);
+  --toolbar-gap: 3vh;
+  --nameplate-bg: rgba(255, 255, 255, 0.12);
+  --nameplate-radius: 16px;
+  --nameplate-scale: 1;
+  --nameplate-shadow: rgba(0, 0, 0, 0.35);
+  --logo-height: 3vh;
+  --music-on-bg: #8d1420;
+  --music-on-border: #e8c068;
+  --festive-panel: #17402c;
+  --festive-panel-light: #2e5341;
+  --festive-panel-dark: #091a12;
+  --festive-footer: 19.75vh;
+  --festive-glow: rgba(6, 18, 12, 0.7);
+  --festive-title-scale: 1;
+}
+
+html,
+body {
+  cursor: url("../assets/mouse.png"), auto;
+}
+
+model-viewer {
+  cursor: url("../assets/mouse.png"), auto !important;
+}
