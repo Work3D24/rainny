@@ -1,127 +1,95 @@
 <!doctype html>
-<html lang="th">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>Special of TF</title>
+<html lang="th" class="is-festive">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Special of TF</title>
+    <meta name="description" content="Rainy! Rainy! My name is Rainy!" />
+    <meta name="theme-color" content="#0b1a12" />
 
-  <!-- Metadata สำหรับ Social Share -->
-  <meta property="og:title" content="Special of TF" />
-  <meta property="og:description" content="Rainy! Rainy! My name is Rainy!" />
-  <meta property="og:url" content="https://specialoftf.vercel.app/" />
-  <meta property="og:type" content="website" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Special of TF" />
+    <meta property="og:description" content="Rainy! Rainy! My name is Rainy!" />
+    <meta property="og:url" content="https://specialoftf.vercel.app" />
+    <meta name="twitter:card" content="summary" />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Special of TF" />
-  <meta name="twitter:description" content="Rainy! Rainy! My name is Rainy!" />
-
-  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
-  <style>
-    :root{
-      --bg-top: #F8F8FF;
-      --bg-bottom: #B0E2FF;
-      --card-shadow: 0 10px 30px rgba(0,0,0,0.45);
-    }
-    html,body{
-      height:100%;
-      margin:0;
-      font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI";
-      color:#fff;
-      background:linear-gradient(to bottom,var(--bg-top) 0%, var(--bg-top) 70%, var(--bg-bottom) 100%);
-      cursor: url("/assets/mouse.png"), auto;
-    }
-    .page{ display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; }
-    .page.ar-active{ background:transparent; }
-
-    /* กล่องโมเดล */
-    .viewer-card{
-      width:100%;
-      max-width:900px;
-      height:65vh;
-      background:transparent;
-      border-radius:20px;
-      box-shadow: var(--card-shadow);
-      overflow:hidden;
-    }
-    model-viewer{
-      width:100%;
-      height:100%;
-      background:transparent;
-      shadow-intensity:1;
-      shadow-softness:0.9;
-      cursor: url("/assets/mouse.png"), auto !important;
-    }
-
-    /* Egg Day */
-    .egg-day-wrap{ margin-top: 3vh; display:flex; justify-content:center; width:100%; }
-    .glass {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: .55em;
-      padding: .5em 1.1em;
-      border-radius: 16px;
-      background: rgba(255,255,255,.12);
-      backdrop-filter: blur(14px) saturate(120%);
-      -webkit-backdrop-filter: blur(14px) saturate(120%);
-      box-shadow: 0 8px 24px rgba(0,0,0,.35);
-    }
-    .glass .label{ font-weight:700; font-size: clamp(14px, 2vw, 20px); color:#fff; white-space: nowrap; }
-    .glass .evo{ height: 1.2em; width: auto; object-fit: contain; }
-
-    /* โลโก้ */
-    .logo-left, .logo-right{ position:fixed; bottom:1vh; }
-    .logo-left{ left:1vw; }
-    .logo-right{ right:1vw; }
-    .logo-left img, .logo-right img{ height:3vh; width:auto; object-fit:contain; }
-
-    /* Popup (ยังคง style ไว้ แต่จะไม่แสดง) */
-    .popup-overlay {
-      display: none !important;
-    }
-  </style>
-</head>
-<body>
-  <div class="page" id="page-root">
-    <!-- กล่องโมเดล -->
-    <div class="viewer-card">
-      <model-viewer id="mv"
-        src="/assets/model01.glb"
-        ios-src="/assets/model01.usdz"
-        alt="Special of TF"
-        ar ar-modes="webxr scene-viewer quick-look"
-        environment-image="neutral"
-        camera-controls autoplay
-        exposure="1"
-        shadow-intensity="1"
-        shadow-softness="0.9">
-      </model-viewer>
-    </div>
-
-    <!-- Egg Day -->
-    <div class="egg-day-wrap">
-      <div class="glass">
-        <img class="evo" src="/assets/imageevo.png" alt="Evolution">
-        <span class="label"> RAINY </span>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script type="module" src="vendor/model-viewer-4.4.0.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div class="festive festive--lace">
+      <div class="festive__panel"></div>
+      <div class="festive__title">
+        <img src="assets/fest_gold.webp" alt="Merry Christmas &amp; Happy New Year" />
       </div>
     </div>
 
-    <!-- โลโก้ -->
-    <div class="logo-left"><img src="/assets/logoimage1.png" alt="Logo Left"></div>
-    <div class="logo-right"><img src="/assets/logoimage2.png" alt="Logo Right"></div>
-  </div>
+    <main class="page">
+      <div class="viewer">
+        <model-viewer
+          src="assets/modelXMAS.glb"
+          ios-src="assets/modelXMAS.usdz"
+          alt="Special of TF"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          environment-image="neutral"
+          camera-controls
+          autoplay
+          camera-orbit="-0.07542rad 1.53526rad 1.24886m"
+          data-target="-0.01962m 0.30638m 0.1913m"
+          data-view="37.13765 0.71038"
+          min-camera-orbit="auto auto 20%"
+          max-camera-orbit="auto auto 250%"
+          min-field-of-view="8deg"
+          max-field-of-view="60deg"
+          disable-tap
+          exposure="1"
+          shadow-intensity="1"
+          shadow-softness="0.9"
+        ></model-viewer>
+      </div>
 
-  <!-- Popup (ซ่อนไว้ ไม่ทำงาน) -->
-  <div class="popup-overlay" id="popupOverlay" style="display:none;"></div>
+      <div class="toolbar">
+        <h1 class="nameplate">
+          <span class="nameplate__icon"><img src="assets/imageevo.png" alt="" /></span>
+          <span>RAINY</span>
+        </h1>
+        <button
+          type="button"
+          class="music-button"
+          aria-label="Play music"
+          aria-pressed="false"
+          data-src="assets/music_xmas.mp3"
+          data-volume="50"
+          data-autoplay="true"
+          data-storage-key="music_rainny"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" />
+            <path class="music-button__waves" d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12" />
+            <path class="music-button__mute" d="m16 9.5 5 5m0-5-5 5" />
+          </svg>
+        </button>
+      </div>
 
-  <script>
-  // ปิดการทำงาน popup ทั้งหมด
-  document.addEventListener("DOMContentLoaded", () => {
-    const popup = document.getElementById('popupOverlay');
-    if (popup) popup.style.display = "none";
-    console.log("✅ Popup system disabled");
-  });
-  </script>
-</body>
+      <div class="logo logo--left">
+        <span class="logo__image"><img src="assets/logoimage1.png" alt="Logo Left" /></span>
+      </div>
+      <div class="logo logo--right">
+        <span class="logo__image"><img src="assets/logoimage2_3.png" alt="Logo Right" /></span>
+      </div>
+    </main>
+  </body>
 </html>
